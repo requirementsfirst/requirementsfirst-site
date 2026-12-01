@@ -79,7 +79,7 @@ What's in it, every time:
 
 **What we don't know.** A questions section, listed explicitly. The BAs and PMs I respect most are the ones who put their unknowns on the page where the engineering team can see them. Pretending you have answers you don't have is worse than admitting you don't.
 
-**The decision and its expiry.** What is being committed to, and what conditions would cause us to revisit it. Most decisions are reversible; treating them as permanent creates the bureaucratic instinct that killed old-style BRDs.
+**The decision and its expiry.** What is being committed to, and what conditions would cause us to revisit it. Most decisions are reversible; treating them as permanent creates the bureaucratic instinct that killed old-style BRDs. When one does change after sign-off, [trace the change through the requirement's ID, not the document version](/posts/requirements-change-after-sign-off/).
 
 That's the artifact. Two to four pages or equivalent. Generally written by the BA or PM, reviewed by engineering and product, kept in one place per feature. Not a 200-page tome. Not a title-only ticket. A real thinking document, in whatever container the team uses.
 

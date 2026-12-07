@@ -1,6 +1,6 @@
 # Weekly search data
 
-Generated 2026-11-30 by the Weekly data workflow. Windows end 2026-11-27.
+Generated 2026-12-07 by the Weekly data workflow. Windows end 2026-12-04.
 
 ## Google Search Console
 Not configured (GSC_SERVICE_ACCOUNT_JSON secret missing).

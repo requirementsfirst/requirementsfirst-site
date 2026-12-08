@@ -55,7 +55,7 @@ You do not need one for an internal product team that sits together and ships ev
 
 ## The contrarian part: separate documents are often a cost
 
-The usual advice treats BRD, FRD and SRS as a staircase you must climb. In practice, splitting them creates a specific failure. The BRD gets signed and filed. The FRD gets written by someone else, weeks later. The link between them survives only in one person's head. Six months on, nobody can say why FR-37 exists, and nobody dares remove it.
+The usual advice treats BRD, FRD and SRS as a staircase you must climb. In practice, splitting them creates a specific failure. The BRD gets signed and filed. The FRD gets written by someone else, weeks later. The link between them survives only in one person's head. Six months on, nobody can say why FR-37 exists, and nobody dares remove it. And the first time a signed requirement changes, nobody can list what else it touches; [requirements change after sign-off](/posts/requirements-change-after-sign-off/) shows what that costs and how to log it.
 
 For most projects I would write one document in two parts. Part one is business requirements, agreed and signed before anything else. Part two is functional requirements, each carrying the ID of the business requirement it serves. It is one file, so the trace cannot silently break, and two parts, so the sponsor knows exactly what she is approving.
 
@@ -83,6 +83,8 @@ Cream rows hold a complete refund portal example, so you can see what a finished
 ## Get the template
 
 [Download the BRD and FRD template for Word](https://requirementsfirst.gumroad.com/l/mbmqht). It is free: enter 0 at checkout and the file link arrives straight away. It also opens in Google Docs and LibreOffice.
+
+If you want the full set, the [BA Template Kit (Excel + Word)](https://requirementsfirst.gumroad.com/l/lglkd) bundles this Word template with the traceability matrix and three files that are not free on the site: a RACI matrix, a change request log and a decision log. It costs 19 dollars.
 
 Do not fill in every section because it is there. If the sponsor will not put a number on an objective, that blank cell is the most useful thing in the document. Take it to her before you write a single functional requirement.
 

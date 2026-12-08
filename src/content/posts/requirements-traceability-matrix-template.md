@@ -1,7 +1,7 @@
 ---
 author: Arun Mehta
 pubDatetime: 2026-10-27T08:10:00.000+05:30
-title: "Requirements traceability matrix template (free Excel and Notion): three linked tables"
+title: "Requirements traceability matrix template in Excel (free download): three linked sheets"
 slug: requirements-traceability-matrix-template
 featured: false
 draft: false
@@ -10,7 +10,7 @@ tags:
   - requirements
   - documentation
   - craft
-description: "A free requirements traceability matrix template for Excel and Notion. Links business requirements, functional requirements and tests, and calculates coverage."
+description: "Free requirements traceability matrix template in Excel, plus Notion. Links business requirements, functional requirements and tests, and calculates coverage."
 ---
 
 A requirements traceability matrix answers one question: for everything the business asked for, can we show that we built it and proved it works? It is a simple question. The usual way of answering it, one enormous spreadsheet, is why most traceability matrices are out of date by the second sprint.
@@ -94,6 +94,8 @@ There are two free versions. Both come with the refund portal example filled in.
 **Excel.** [Download the Requirements Traceability Matrix for Excel](https://requirementsfirst.gumroad.com/l/scfqu). It is free: enter 0 at checkout. It also opens in Google Sheets and LibreOffice. Three sheets, Business Reqs, Functional Reqs and Test Cases, with dropdowns for the links, so you pick an ID instead of typing one. Coverage and trace status are formulas and colour themselves red, amber or green. No macros.
 
 **Notion.** The three linked databases with automatic IDs (BR, FR, TC), coverage and trace status calculated for you, a trace status view, a coverage gaps list and a failing tests list. [Get the Notion version](https://requirementsfirst.gumroad.com/l/bkgdtg). It is pay what you want, so enter 0 at checkout.
+
+If you want the full set, the [BA Template Kit (Excel + Word)](https://requirementsfirst.gumroad.com/l/lglkd) bundles this matrix with a filled-in example, the BRD and FRD Word template, and three files that are not free on the site: a RACI matrix, a change request log and a decision log. It costs 19 dollars.
 
 ## How the Excel version handles many-to-many links
 

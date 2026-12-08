@@ -1,7 +1,7 @@
 ---
 author: Arun Mehta
 pubDatetime: 2026-07-18T20:21:24.000+05:30
-title: "Business requirements vs functional requirements: the difference that actually matters"
+title: "Business requirements vs functional requirements: examples, a one-question test and a free template"
 slug: business-requirements-vs-functional-requirements
 featured: true
 draft: false
@@ -9,7 +9,7 @@ tags:
   - business-analysis
   - requirements
   - craft
-description: "Business requirements vs functional requirements, explained with examples, and the difference that actually changes how a BA works."
+description: "Business requirements vs functional requirements with examples: the one-question test that tells them apart, how they link, and a free BRD and FRD template."
 ---
 
 The difference between business requirements and functional requirements is one of the most searched questions in business analysis, and most of the answers are technically correct and practically useless. They tell you a business requirement is the "what and why" and a functional requirement is the "how." True, and it does not help you the next time you are staring at a stakeholder request trying to figure out which is which.
@@ -68,7 +68,7 @@ This hierarchy is also a check. If you have a functional requirement that does n
 
 People searching this question often also mean to ask about non-functional requirements, so it is worth placing them.
 
-A functional requirement says what the system does. A non-functional requirement says how well it must do it. "The system must display the health score" is functional. "The health score page must load in under two seconds" is non-functional. Same feature, different dimension. Non-functional requirements cover performance, security, availability, accessibility, and similar quality attributes. They constrain the functional requirements rather than replacing them.
+A functional requirement says what the system does. A non-functional requirement says how well it must do it. "The system must display the health score" is functional. "The health score page must load in under two seconds" is non-functional. Same feature, different dimension. Non-functional requirements cover performance, security, availability, accessibility, and similar quality attributes. They constrain the functional requirements rather than replacing them. For the test that separates functional from non-functional, and the three ways NFRs fail, read [functional vs non-functional requirements](/posts/functional-vs-non-functional-requirements/).
 
 ## How to tell which one you are writing, in real time
 
@@ -93,6 +93,8 @@ The distinction matters because confusing the first two either smuggles an unval
 ## Get the template
 
 If you need to write these down for a real project, [the free BRD and FRD template for Word](https://requirementsfirst.gumroad.com/l/mbmqht) keeps both levels in one file, with a trace check and a worked example. Enter 0 at checkout. For when to split the documents and where an SRS fits, read [BRD vs FRD vs SRS](/posts/brd-vs-frd-vs-srs/).
+
+If you want the full set, the [BA Template Kit (Excel + Word)](https://requirementsfirst.gumroad.com/l/lglkd) bundles this Word template with the traceability matrix and three files that are not free on the site: a RACI matrix, a change request log and a decision log. It costs 19 dollars.
 
 ---
 

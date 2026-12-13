@@ -158,6 +158,11 @@ def cloudflare():
     return md
 
 
+if not any(os.environ.get(k) for k in ("GSC_SERVICE_ACCOUNT_JSON", "BING_API_KEY", "GUMROAD_TOKEN", "CF_API_TOKEN")):
+    # No secrets yet: keep whatever numbers are already in the file (e.g. pulled by hand or by the laptop task).
+    print("No API secrets configured; leaving docs/search-data.md unchanged.")
+    raise SystemExit(0)
+
 section("Google Search Console", gsc)
 section("Bing Webmaster Tools", bing)
 section("Gumroad", gumroad)

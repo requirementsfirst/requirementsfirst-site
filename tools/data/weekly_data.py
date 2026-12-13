@@ -33,12 +33,34 @@ def table(headers, rows):
     return "\n".join(lines) + "\n"
 
 
+def previous_section(title):
+    """Body of '## title' in the existing file, so a failed source keeps its last good numbers."""
+    if not OUT.exists():
+        return ""
+    text = OUT.read_text()
+    marker = f"\n## {title}\n"
+    if marker not in text:
+        return ""
+    body = text.split(marker, 1)[1].split("\n## ", 1)[0]
+    # Drop an older carry-over note so they don't stack up week after week.
+    if body.lstrip("\n").startswith("_Carried over"):
+        body = body.lstrip("\n").split("\n\n", 1)[1] if "\n\n" in body.lstrip("\n") else ""
+    if body.strip().startswith(("Not available", "Not configured")):
+        return ""
+    return body
+
+
 def section(title, fn):
     out.append(f"\n## {title}\n")
     try:
         out.append(fn())
     except Exception as e:  # keep going: one broken source must not hide the others
-        out.append(f"Not available: {type(e).__name__}: {str(e)[:300]}\n")
+        err = f"{type(e).__name__}: {str(e)[:200]}"
+        prev = previous_section(title)
+        if prev.strip():
+            out.append(f"\n_Carried over from the previous file because this week's pull failed ({err})._\n\n" + prev.lstrip("\n"))
+        else:
+            out.append(f"Not available: {err}\n")
 
 
 def gsc():

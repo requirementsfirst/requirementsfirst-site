@@ -3,7 +3,35 @@
 Generated 2026-12-13 by the Weekly data workflow. Windows end 2026-12-10.
 
 ## Google Search Console
-Not available: HTTPError: 403 Client Error: Forbidden for url: https://searchconsole.googleapis.com/webmasters/v3/sites/https%3A%2F%2Frequirementsfirst.com%2F/searchAnalytics/query
+
+_Pulled by hand on 2026-12-13 (API access pending)._
+
+| Window | Clicks | Impressions | CTR | Position |
+| --- | --- | --- | --- | --- |
+| Last 7 days (5 to 11 Dec) | 0 | 722 | 0% | 19.0 |
+| Last 28 days (14 Nov to 11 Dec) | 17 | 2,980 | 0.6% | 22.2 |
+| Since 25 Oct | 31 | 4,270 | 0.7% | 24.0 |
+
+### Top pages, 28 days
+
+| Page | Clicks | Impressions |
+| --- | --- | --- |
+| /posts/business-requirements-vs-functional-requirements/ | 5 | 849 |
+| /posts/brd-vs-frd-vs-srs/ | 5 | 421 |
+| /posts/requirements-traceability-matrix-template/ | 3 | 710 |
+| /posts/invest-spidr-both-miss-the-point/ | 2 | 14 |
+| /posts/what-to-write-up-after-the-discovery-conversation/ | 1 | 37 |
+| /posts/five-questions-three-worked-examples/ | 1 | 9 |
+| /posts/assumption-log-template-for-business-analysts/ | 0 | 278 |
+| /posts/requirements-traceability-matrix-example/ | 0 | 154 |
+| /posts/acceptance-criteria-that-actually-prevent-bugs/ | 0 | 119 |
+| /posts/ba-vs-po-vs-pm-the-honest-difference/ | 0 | 61 |
+
+### Top queries, last 7 days (all 0 clicks)
+
+requirements traceability matrix template (29 impressions), assumption log (21), business requirements vs functional requirements (17), traceability matrix template (15), business assumptions template (9), assumption log template (9), business requirements (9), business vs functional requirements (8), brd vs frd vs srs (8), requirements traceability matrix example template (8).
+
+Note: the assumption log cluster (assumption log, assumption log template, business assumptions template) now has 278 impressions in 28 days with no dedicated free file beyond the paid Notion tracker.
 
 ## Bing Webmaster Tools
 | Query | Clicks | Impressions |

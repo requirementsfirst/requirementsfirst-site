@@ -4,7 +4,9 @@ Run by .github/workflows/weekly-data.yml every Monday. Each source is optional:
 if its secret is missing or the call fails, the file says so and the rest still runs.
 
 Secrets (GitHub repo settings > Secrets and variables > Actions):
-  GSC_SERVICE_ACCOUNT_JSON  Google service account key with access to the Search Console property
+  GSC_CLIENT_ID, GSC_CLIENT_SECRET, GSC_REFRESH_TOKEN
+                            OAuth client + read-only refresh token from the property owner (preferred)
+  GSC_SERVICE_ACCOUNT_JSON  Google service account key with access to the Search Console property (fallback)
   BING_API_KEY              Bing Webmaster Tools API key
   GUMROAD_TOKEN             Gumroad access token
   CF_API_TOKEN              Cloudflare API token with Account Analytics: Read
@@ -64,15 +66,30 @@ def section(title, fn):
 
 
 def gsc():
-    key = os.environ.get("GSC_SERVICE_ACCOUNT_JSON")
-    if not key:
-        return "Not configured (GSC_SERVICE_ACCOUNT_JSON secret missing).\n"
-    from google.oauth2 import service_account
     from google.auth.transport.requests import AuthorizedSession
 
-    creds = service_account.Credentials.from_service_account_info(
-        json.loads(key), scopes=["https://www.googleapis.com/auth/webmasters.readonly"]
-    )
+    scopes = ["https://www.googleapis.com/auth/webmasters.readonly"]
+    refresh = os.environ.get("GSC_REFRESH_TOKEN")
+    key = os.environ.get("GSC_SERVICE_ACCOUNT_JSON")
+    if refresh:
+        # Read-only OAuth grant from the site owner's account. Used because Google
+        # currently refuses to add new service accounts to Search Console.
+        from google.oauth2.credentials import Credentials
+
+        creds = Credentials(
+            None,
+            refresh_token=refresh,
+            client_id=os.environ["GSC_CLIENT_ID"],
+            client_secret=os.environ["GSC_CLIENT_SECRET"],
+            token_uri="https://oauth2.googleapis.com/token",
+            scopes=scopes,
+        )
+    elif key:
+        from google.oauth2 import service_account
+
+        creds = service_account.Credentials.from_service_account_info(json.loads(key), scopes=scopes)
+    else:
+        return "Not configured (no GSC_REFRESH_TOKEN or GSC_SERVICE_ACCOUNT_JSON secret).\n"
     s = AuthorizedSession(creds)
     url = f"https://searchconsole.googleapis.com/webmasters/v3/sites/{requests.utils.quote(SITE, safe='')}/searchAnalytics/query"
 
@@ -180,7 +197,7 @@ def cloudflare():
     return md
 
 
-if not any(os.environ.get(k) for k in ("GSC_SERVICE_ACCOUNT_JSON", "BING_API_KEY", "GUMROAD_TOKEN", "CF_API_TOKEN")):
+if not any(os.environ.get(k) for k in ("GSC_REFRESH_TOKEN", "GSC_SERVICE_ACCOUNT_JSON", "BING_API_KEY", "GUMROAD_TOKEN", "CF_API_TOKEN")):
     # No secrets yet: keep whatever numbers are already in the file (e.g. pulled by hand or by the laptop task).
     print("No API secrets configured; leaving docs/search-data.md unchanged.")
     raise SystemExit(0)

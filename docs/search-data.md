@@ -1,8 +1,10 @@
 # Weekly search data
 
-Generated 2026-12-13 by the Weekly data workflow. Windows end 2026-12-10.
+Generated 2026-12-14 by the Weekly data workflow. Windows end 2026-12-11.
 
 ## Google Search Console
+
+_Carried over from the previous file because this week's pull failed (HTTPError: 403 Client Error: Forbidden for url: https://searchconsole.googleapis.com/webmasters/v3/sites/https%3A%2F%2Frequirementsfirst.com%2F/searchAnalytics/query)._
 
 _Pulled by hand on 2026-12-13 (API access pending)._
 
@@ -50,17 +52,17 @@ Note: the assumption log cluster (assumption log, assumption log template, busin
 | raid log example red yellow green | 0 | 3 |
 | requirement traceability matrix excel example | 0 | 3 |
 | difference between business requirements and functional requirements | 0 | 3 |
-| are brd and frd craeted simultanwausy and srs | 0 | 3 |
 | define requirement traceability matrix example | 0 | 3 |
+| are brd and frd craeted simultanwausy and srs | 0 | 3 |
 | a final switching decision was not observed. a stronger discovery conversation would help andrew establish value, address potential concerns about leaving at&t, and confidently guide the customer toward the next step. | 0 | 2 |
 | business vs functional requirement definitions | 0 | 2 |
-| functional requirements, system requirements, business rule | 0 | 2 |
-| example of functional requirements from business requirements | 0 | 2 |
 | how do you distinguish business requirements from functional requirements? | 0 | 2 |
+| example of functional requirements from business requirements | 0 | 2 |
+| functional requirements, system requirements, business rule | 0 | 2 |
 | requirt firts | 0 | 2 |
-| business requirment vs functional requirement | 0 | 2 |
 | stakeholder discovery | 0 | 2 |
-| pm vs po vs ba | 0 | 2 |
+| business requirment vs functional requirement | 0 | 2 |
+| what's the difference between a functional requirement and a solution requirement and a business requirement | 0 | 2 |
 
 ## Gumroad
 | Product | Price | Sales (incl. $0) | Revenue | Link |
@@ -91,9 +93,9 @@ None.
 | /posts/requirements-traceability-matrix-example/ | 1 | 1 |
 | /posts/assumption-log-template-for-business-analysts/ | 1 | 1 |
 | /posts/the-one-page-artifact-that-earns-the-right-to-push-back/ | 1 | 1 |
-| /posts/requirements-change-after-sign-off/ | 1 | 1 |
 | /posts/requirements-traceability-matrix-template/ | 1 | 1 |
 | /subscribe | 1 | 1 |
+| /posts/2/ | 1 | 1 |
 
 ### Referrers
 

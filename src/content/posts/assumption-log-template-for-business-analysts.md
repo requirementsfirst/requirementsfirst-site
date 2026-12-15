@@ -108,11 +108,11 @@ That last step is the one that changes how stakeholders see the BA. You stop bei
 
 ## Building it yourself
 
-You can build all of this in a spreadsheet in about twenty minutes. Three dropdown columns, three lookup columns that turn the labels into numbers, one formula for the score, and one for the band. Conditional formatting on the band column does the rest.
+There is a free Excel version of this log, with the score and bands built in, in [assumption vs risk vs constraint](/posts/assumption-vs-risk-vs-constraint/), which also covers what belongs in the log and what does not. Or you can build all of this in a spreadsheet in about twenty minutes. Three dropdown columns, three lookup columns that turn the labels into numbers, one formula for the score, and one for the band. Conditional formatting on the band column does the rest.
 
 If you would rather not build it, I put together a version in Notion that does the whole thing out of the box: an Assumption Ledger with the three dropdowns and the score built in, linked to stakeholders, discovery inputs and an open questions list that counts days waiting, plus a dashboard that puts the load-bearing assumptions and the questions still waiting on answers at the top. It comes with the refund portal example filled in so you can see how it works before you clear it and use it on your own project.
 
-It is a one-time purchase: [the Requirements Discovery and Assumption Tracker, on Gumroad](https://requirementsfirst.gumroad.com/l/lrvkcv). The spreadsheet version above is genuinely enough if you are happy to build it.
+It is a one-time purchase: [the Requirements Discovery and Assumption Tracker, on Gumroad](https://requirementsfirst.gumroad.com/l/lrvkcv). The spreadsheet version above is genuinely enough for most projects.
 
 ## The short version
 

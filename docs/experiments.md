@@ -36,7 +36,9 @@ Every bet the site makes, what we expected, when we judge it, and what happened.
 
 - ISO week 52, not an explore week. Default inside the double-down clusters: PRD vs BRD (E7; the BRD page is the fastest growing page on the site) or RTM vs requirements register (E8). Prefer PRD vs BRD: E8 has 0 clicks after 3 weeks and is judged on 4 Jan. E7 passes its judge-on date on 21 Dec; on the 13 Dec numbers it is a signal.
 - No page changes due: BvF, BRD vs FRD vs SRS and RTM template are locked until 5 Jan 2027 (E14, E15), the assumption log page until 12 Jan (E16). RTM example changeable from 21 Dec, but leave it until E8 is judged on 4 Jan.
-- First Tuesday of January is 5 Jan: monthly review. Judge E1 to E4, E6, E7, E8, E10, E11 then. Needs a working Search Console pull (the 14 Dec pull failed with a 403).
+- First Tuesday of January is 5 Jan: monthly review. Judge E1 to E4, E6, E7, E8, E10, E11 then. Search Console works from 16 Dec; search-data.md now has "Queries per page" for every page with 50+ impressions. Use it to write titles: match the query the page already ranks 5 to 10 for.
+- Read from the 16 Dec queries-per-page data (28 days): the RTM template page ranks 33 to 61 on every query it shows for, so its problem is ranking, not CTR. Judge its E14 title test on position, not clicks, and do not spend another title test there. The BvF page ranks 5 to 8 on six phrasings of its core question with 1 click from about 200 impressions: a real CTR gap, which is what E14 tests. The assumption log page sits at 15 to 27 (page 2): needs a stronger page, not a new title.
+- acceptance-criteria-that-actually-prevent-bugs: 121 impressions, position 7.9, 0 clicks in 28 days; last changed 24 Nov, so changeable from 22 Dec. Candidate for a title and description test at the 5 Jan review, using its row in Queries per page (or the top 25 pages table if it is under 50 query-level impressions).
 - Next explore week: ISO 3 (19 Jan 2027).
 
 ## Closed

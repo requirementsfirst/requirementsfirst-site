@@ -127,6 +127,17 @@ def gsc():
     md += "\n### Queries ranking in the top 20, 28 days\n\n" + table(
         ["Query", "Clicks", "Impressions", "CTR", "Position"], [[r["keys"][0], *fmt(r)] for r in top20[:40]]
     )
+    # Which searches each page shows up for: the input for title and description rewrites.
+    pages = {}
+    for r in q(28, ["page", "query"], 5000):
+        pages.setdefault(r["keys"][0].replace(SITE, "/"), []).append(r)
+    md += "\n### Queries per page, 28 days (pages with 50+ impressions)\n"
+    ranked = sorted(pages.items(), key=lambda kv: -sum(x["impressions"] for x in kv[1]))
+    for page, rows in ranked:
+        if sum(x["impressions"] for x in rows) < 50:
+            continue
+        rows = sorted(rows, key=lambda x: (-x["clicks"], -x["impressions"]))[:10]
+        md += f"\n**{page}**\n\n" + table(["Query", "Clicks", "Impressions", "CTR", "Position"], [[x["keys"][1], *fmt(x)] for x in rows])
     return md
 
 

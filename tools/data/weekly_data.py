@@ -99,7 +99,12 @@ def gsc():
             body["dimensions"] = dims
         r = s.post(url, json=body, timeout=60)
         r.raise_for_status()
-        return r.json().get("rows", [])
+        rows = r.json().get("rows", [])
+        # The API breaks ties alphabetically; rank by clicks, then impressions.
+        return sorted(rows, key=lambda x: (-x["clicks"], -x["impressions"]))
+
+    def top(days, dims, n):
+        return q(days, dims, 1000)[:n]
 
     def fmt(r):
         return r["clicks"], r["impressions"], f'{r["ctr"] * 100:.1f}%', f'{r["position"]:.1f}'
@@ -112,13 +117,13 @@ def gsc():
     md += table(["Window", "Clicks", "Impressions", "CTR", "Position"], tot)
     md += "\n### Top pages, 28 days\n\n" + table(
         ["Page", "Clicks", "Impressions", "CTR", "Position"],
-        [[r["keys"][0].replace(SITE, "/"), *fmt(r)] for r in q(28, ["page"])],
+        [[r["keys"][0].replace(SITE, "/"), *fmt(r)] for r in top(28, ["page"], 25)],
     )
     md += "\n### Top queries, 28 days\n\n" + table(
         ["Query", "Clicks", "Impressions", "CTR", "Position"],
-        [[r["keys"][0], *fmt(r)] for r in q(28, ["query"], 50)],
+        [[r["keys"][0], *fmt(r)] for r in top(28, ["query"], 50)],
     )
-    top20 = [r for r in q(28, ["query"], 250) if r["position"] <= 20]
+    top20 = [r for r in q(28, ["query"], 1000) if r["position"] <= 20]
     md += "\n### Queries ranking in the top 20, 28 days\n\n" + table(
         ["Query", "Clicks", "Impressions", "CTR", "Position"], [[r["keys"][0], *fmt(r)] for r in top20[:40]]
     )

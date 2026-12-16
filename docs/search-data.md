@@ -138,12 +138,89 @@ Generated 2026-12-16 by the Weekly data workflow. Windows end 2026-12-13.
 | assumption list | 0 | 1 | 0.0% | 3.0 |
 | assumptions table | 0 | 1 | 0.0% | 9.0 |
 
+### Queries per page, 28 days (pages with 50+ impressions)
+
+**/posts/requirements-traceability-matrix-template/**
+
+| Query | Clicks | Impressions | CTR | Position |
+| --- | --- | --- | --- | --- |
+| requirements traceability matrix template | 0 | 121 | 0.0% | 59.5 |
+| traceability matrix template | 0 | 50 | 0.0% | 32.7 |
+| requirement traceability matrix template | 0 | 35 | 0.0% | 60.6 |
+| requirements traceability matrix example template | 0 | 32 | 0.0% | 56.1 |
+| requirements traceability matrix templates | 0 | 29 | 0.0% | 52.2 |
+| traceability matrix templates | 0 | 29 | 0.0% | 58.0 |
+| requirement traceability matrix template excel | 0 | 28 | 0.0% | 49.3 |
+| requirements matrix template | 0 | 27 | 0.0% | 49.6 |
+| requirements matrix sample | 0 | 24 | 0.0% | 52.9 |
+| traceability matrix sample | 0 | 9 | 0.0% | 50.0 |
+
+**/posts/business-requirements-vs-functional-requirements/**
+
+| Query | Clicks | Impressions | CTR | Position |
+| --- | --- | --- | --- | --- |
+| difference between business requirements and functional requirements | 1 | 19 | 5.3% | 9.0 |
+| business requirements vs functional requirements | 0 | 77 | 0.0% | 8.1 |
+| business requirement vs functional requirement | 0 | 31 | 0.0% | 5.5 |
+| business requirements | 0 | 29 | 0.0% | 32.8 |
+| business vs functional requirements | 0 | 23 | 0.0% | 6.6 |
+| functional requirements vs business requirements | 0 | 18 | 0.0% | 5.3 |
+| difference between functional and business requirements | 0 | 16 | 0.0% | 6.0 |
+| business requirement | 0 | 12 | 0.0% | 29.4 |
+| difference between business and functional requirements | 0 | 12 | 0.0% | 7.6 |
+| what is the difference between business requirements and functional requirements | 0 | 12 | 0.0% | 7.2 |
+
+**/posts/assumption-log-template-for-business-analysts/**
+
+| Query | Clicks | Impressions | CTR | Position |
+| --- | --- | --- | --- | --- |
+| assumption log | 0 | 51 | 0.0% | 19.4 |
+| business assumptions template | 0 | 35 | 0.0% | 15.9 |
+| assumption log template | 0 | 25 | 0.0% | 15.0 |
+| assumptions log | 0 | 25 | 0.0% | 26.6 |
+| assumptions log template | 0 | 8 | 0.0% | 16.6 |
+| assumption grid template | 0 | 5 | 0.0% | 50.0 |
+| assumption in brd | 0 | 2 | 0.0% | 8.5 |
+| assumption sheet example | 0 | 2 | 0.0% | 16.0 |
+| assumption list | 0 | 1 | 0.0% | 3.0 |
+| assumption sheet | 0 | 1 | 0.0% | 35.0 |
+
+**/posts/brd-vs-frd-vs-srs/**
+
+| Query | Clicks | Impressions | CTR | Position |
+| --- | --- | --- | --- | --- |
+| brd vs frd vs srs | 1 | 55 | 1.8% | 7.1 |
+| difference between brd frd and srs | 0 | 14 | 0.0% | 5.7 |
+| brd frd srs | 0 | 11 | 0.0% | 8.3 |
+| frd vs | 0 | 8 | 0.0% | 30.6 |
+| oei vs frd | 0 | 6 | 0.0% | 20.8 |
+| brd vs frd | 0 | 4 | 0.0% | 18.5 |
+| what is brd frd and srs | 0 | 4 | 0.0% | 7.2 |
+| brd frd srs documents | 0 | 3 | 0.0% | 10.7 |
+| brd frd srs full form | 0 | 3 | 0.0% | 34.0 |
+| brd srs frd | 0 | 3 | 0.0% | 8.3 |
+
+**/posts/requirements-traceability-matrix-example/**
+
+| Query | Clicks | Impressions | CTR | Position |
+| --- | --- | --- | --- | --- |
+| requirements traceability matrix template | 0 | 16 | 0.0% | 55.4 |
+| requirements traceability matrix example | 0 | 11 | 0.0% | 72.8 |
+| requirement traceability matrix template excel | 0 | 9 | 0.0% | 37.7 |
+| example requirements traceability matrix | 0 | 8 | 0.0% | 63.1 |
+| traceability matrix template | 0 | 8 | 0.0% | 76.9 |
+| example of requirements traceability matrix | 0 | 7 | 0.0% | 75.3 |
+| requirements matrix sample | 0 | 7 | 0.0% | 63.9 |
+| requirements traceability matrix example template | 0 | 5 | 0.0% | 66.8 |
+| how to create traceability matrix in excel | 0 | 3 | 0.0% | 52.0 |
+| requirement traceability matrix template | 0 | 3 | 0.0% | 62.3 |
+
 ## Bing Webmaster Tools
 | Query | Clicks | Impressions |
 | --- | --- | --- |
 | business requirements vs functional | 0 | 20 |
-| functional vs business requirements | 0 | 9 |
 | business requirements vs functional requirements | 0 | 9 |
+| functional vs business requirements | 0 | 9 |
 | business vs functional requirements examples | 0 | 7 |
 | brd vs frd vs srs | 0 | 5 |
 | business requirement vs functional requirement | 0 | 4 |
@@ -157,15 +234,15 @@ Generated 2026-12-16 by the Weekly data workflow. Windows end 2026-12-13.
 | difference between business requirements and functional requirements | 0 | 3 |
 | define requirement traceability matrix example | 0 | 3 |
 | are brd and frd craeted simultanwausy and srs | 0 | 3 |
-| business vs functional requirement definitions | 0 | 2 |
 | a final switching decision was not observed. a stronger discovery conversation would help andrew establish value, address potential concerns about leaving at&t, and confidently guide the customer toward the next step. | 0 | 2 |
-| requirt firts | 0 | 2 |
-| functional requirements, system requirements, business rule | 0 | 2 |
-| how do you distinguish business requirements from functional requirements? | 0 | 2 |
+| business vs functional requirement definitions | 0 | 2 |
 | example of functional requirements from business requirements | 0 | 2 |
-| stakeholder discovery | 0 | 2 |
+| how do you distinguish business requirements from functional requirements? | 0 | 2 |
+| functional requirements, system requirements, business rule | 0 | 2 |
+| requirt firts | 0 | 2 |
 | business requirment vs functional requirement | 0 | 2 |
-| difference between functional requiremetns and business requirements | 0 | 2 |
+| stakeholder discovery | 0 | 2 |
+| business analyst vs product owner vs pmo vs ai governance role scopes in market and growth | 0 | 2 |
 
 ## Gumroad
 | Product | Price | Sales (incl. $0) | Revenue | Link |
@@ -190,20 +267,29 @@ None.
 
 | Path | Page views | Visits |
 | --- | --- | --- |
+| / | 5 | 5 |
 | /posts/brd-vs-frd-vs-srs/ | 3 | 3 |
-| / | 3 | 3 |
+| /posts/assumption-log-template-for-business-analysts/ | 2 | 2 |
+| /rss.xml/ | 1 | 1 |
+| /posts/business-requirements-vs-functional-requirements/ | 1 | 1 |
+| /search/ | 1 | 1 |
 | /posts/invest-spidr-both-miss-the-point/ | 1 | 1 |
 | /posts/how-to-actually-run-a-stakeholder-discovery-conversation/ | 1 | 1 |
-| /posts/assumption-log-template-for-business-analysts/ | 1 | 1 |
+| /about/ | 1 | 1 |
+| /tags/ | 1 | 1 |
 | /posts/the-one-page-artifact-that-earns-the-right-to-push-back/ | 1 | 1 |
 | /posts/requirements-traceability-matrix-template/ | 1 | 1 |
 | /subscribe | 1 | 1 |
 | /posts/2/ | 1 | 1 |
 | /posts/assumption-vs-risk-vs-constraint/ | 1 | 1 |
+| /posts/ | 1 | 1 |
 
 ### Referrers
 
 | Referrer | Page views |
 | --- | --- |
-| www.aocr.org | 10 |
-| www.bing.com | 10 |
+| (direct) | 17 |
+| www.bing.com | 3 |
+| t.co | 1 |
+| www.google.com | 1 |
+| www.aocr.org | 1 |

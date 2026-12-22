@@ -71,6 +71,6 @@ The other thing that happens — and this is the part nobody mentions — is tha
 
 ## What to actually optimise for
 
-If you take one thing from this: spend less time refining your story-writing technique and more time getting good at the conversation that happens before the story exists. Practice asking the three questions out loud. Practice pushing back, politely, when a stakeholder hands you a solution disguised as a requirement. Practice writing one paragraph that describes the problem in your own words before you ever open Jira.
+If you take one thing from this: spend less time refining your story-writing technique and more time getting good at the conversation that happens before the story exists. Practice asking the three questions out loud. Practice pushing back, politely, when a stakeholder hands you a [solution disguised as a requirement](/posts/business-requirements-vs-technical-requirements/). Practice writing one paragraph that describes the problem in your own words before you ever open Jira.
 
 The story-writing will get easier on its own. The story-writing was never the hard part.

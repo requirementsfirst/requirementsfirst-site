@@ -1,0 +1,40 @@
+# AI series topic list
+
+Daily AI-and-work articles (E18) take the top Queued topic. One page per question: the variants listed under a topic belong on that page, never on a second one.
+
+Demand evidence: Google autocomplete (suggestqueries.google.com, client=firefox, hl=en, gl=in), pulled 25 Dec 2026, plus Search Console queries in docs/search-data.md. A phrase that Google autocompletes is something people type often enough to be suggested; order within a list roughly tracks volume. Ranked on demand, fit with the site's BA, PO, PM and QA readers, and whether a small site can win it (role-specific and India-specific beat generic).
+
+Refreshed every Monday by the daily task (see its prompt). Status: Queued, Published (date, slug), or Dropped (reason).
+
+## Queued
+
+| # | Question (working title) | Search phrases seen (autocomplete unless noted) | Status |
+|---|---|---|---|
+| 1 | Will AI replace business analysts? | will ai replace business analyst jobs; will ai replace business analyst; does ai replace business analyst; will ai replace business systems analysts; will analysts be replaced by ai; ai business analyst jobs | Queued |
+| 2 | Will AI replace software testers? Manual vs automation vs QA | will ai replace testers; will ai replace testing jobs; will ai replace qa testers; will ai replace manual testers; will ai replace automation testers | Queued |
+| 3 | AI impact on IT jobs in India: what the numbers say | ai impact on it jobs in india; ai impact on indian it jobs; ai impact on it job market; ai impact on bangalore it jobs; ai layoffs india | Queued |
+| 4 | Is business analyst a good career in 2027? | is business analyst a good career in future; ...in india; ...for freshers; ...in 2026; ...option | Queued |
+| 5 | Will AI replace product managers? | will ai replace product managers; will ai replace product manager jobs; how will ai change product management; can ai replace managers | Queued |
+| 6 | Which jobs will AI replace first, and which last? (tech roles) | which jobs will ai replace first; ...last; ...in india; ...by 2030; ...the most; jobs safe from ai; jobs safe from ai in 10 years | Queued |
+| 7 | AI product manager: what the job is, salary in India and a roadmap | ai product manager; ai product manager salary in india; ai product manager roadmap; ai product manager jobs; ai product manager course | Queued |
+| 8 | Will AI replace data analysts? (and BI analysts) | will ai replace data analyst jobs; will ai replace business intelligence analyst | Queued |
+| 9 | AI skills to learn for jobs in 2027 (for people who don't code) | ai skills to learn for jobs; ...for work; ...for beginners; ...for the future; ai skills to learn in 2026 | Queued |
+| 10 | Does manual testing have a future? | future of manual testing; future of manual tester; future of manual testing in the age of ai; does manual testing have future | Queued |
+| 11 | How to switch your career to AI from BA, QA or support (without becoming an ML engineer) | how to switch career to ai; ...to gen ai; ...to artificial intelligence | Queued |
+| 12 | AI layoffs in 2026: what actually happened in tech (dated, refreshed monthly) | ai layoffs 2026; ai layoffs india; ai layoffs tracker; ai layoffs news; ai layoffs in bangalore | Queued |
+| 13 | Should I learn AI or coding first? (freshers and career switchers) | should i learn ai or coding; ...or python; ...or software engineering; can i learn ai and ml without coding | Queued |
+
+## To verify on the next refresh
+
+Will AI replace scrum masters / project managers / product owners; is it worth entering tech as a fresher now; AI and the BA interview (what hiring managers ask now); prompt engineering as a job; how to use AI at work without making yourself replaceable.
+
+## Published
+
+| Date | Slug | Topic # |
+|---|---|---|
+
+## Dropped
+
+| Topic | Reason |
+|---|---|
+| Will AI replace software engineers / IT jobs / humans | Huge demand but dominated by large publishers; outside what this site can win. Covered only as context inside role pages |

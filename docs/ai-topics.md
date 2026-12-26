@@ -10,7 +10,6 @@ Refreshed every Monday by the daily task (see its prompt). Status: Queued, Publi
 
 | # | Question (working title) | Search phrases seen (autocomplete unless noted) | Status |
 |---|---|---|---|
-| 1 | Will AI replace business analysts? | will ai replace business analyst jobs; will ai replace business analyst; does ai replace business analyst; will ai replace business systems analysts; will analysts be replaced by ai; ai business analyst jobs | Queued |
 | 2 | Will AI replace software testers? Manual vs automation vs QA | will ai replace testers; will ai replace testing jobs; will ai replace qa testers; will ai replace manual testers; will ai replace automation testers | Queued |
 | 3 | AI impact on IT jobs in India: what the numbers say | ai impact on it jobs in india; ai impact on indian it jobs; ai impact on it job market; ai impact on bangalore it jobs; ai layoffs india | Queued |
 | 4 | Is business analyst a good career in 2027? | is business analyst a good career in future; ...in india; ...for freshers; ...in 2026; ...option | Queued |
@@ -32,6 +31,7 @@ Will AI replace scrum masters / project managers / product owners; is it worth e
 
 | Date | Slug | Topic # |
 |---|---|---|
+| 2026-12-26 | will-ai-replace-business-analysts | 1 (Will AI replace business analysts?) |
 
 ## Dropped
 

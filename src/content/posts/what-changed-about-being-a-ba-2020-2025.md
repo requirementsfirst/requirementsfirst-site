@@ -53,7 +53,7 @@ This is fine for the moment because the market still values surface signals. It 
 
 Two forces are closing the gap:
 
-The first is AI itself. Surface BA work is exactly what AI tools are best at. Drafting stories, summarising transcripts, formatting acceptance criteria, generating documentation. Any BA whose value is concentrated in those activities is competing directly with a tool that costs $20 a month and gets better every quarter. The market is going to notice within the next few years.
+The first is AI itself. Surface BA work is exactly what AI tools are best at. Drafting stories, summarising transcripts, formatting acceptance criteria, generating documentation. Any BA whose value is concentrated in those activities is competing directly with a tool that costs $20 a month and gets better every quarter. The market is going to notice within the next few years. (I looked at what the 2026 hiring data says about that in [Will AI replace business analysts?](/posts/will-ai-replace-business-analysts/))
 
 The second is that companies are starting to feel the cost of BAs who can document fast but can't think well. The features ship, the documentation is clean, the metrics don't move. Eventually someone asks why, and the answer points back to requirements that were well-formed but aimed at the wrong target. The teams that get burned by this start hiring differently.
 

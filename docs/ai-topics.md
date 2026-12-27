@@ -10,6 +10,8 @@ Refreshed every Monday by the daily task (see its prompt). Status: Queued, Publi
 
 | # | Question (working title) | Search phrases seen (autocomplete unless noted) | Status |
 |---|---|---|---|
+| 14 | ChatGPT prompts for business analysts that hold up in real requirements work (free Word prompt pack) | chatgpt prompts for business analyst; chatgpt prompts for business analysis; best chatgpt prompts for business analysis | Queued (added 27 Dec: top priority) |
+| 15 | AI tools for business analysts: what actually helps, free and paid | ai tools for business analyst; best ai tools for business analyst; gen ai tools for business analyst; ai tools for business analyst free; ai tools for business analysis | Queued (added 27 Dec: second) |
 | 3 | AI impact on IT jobs in India: what the numbers say | ai impact on it jobs in india; ai impact on indian it jobs; ai impact on it job market; ai impact on bangalore it jobs; ai layoffs india | Queued |
 | 4 | Is business analyst a good career in 2027? | is business analyst a good career in future; ...in india; ...for freshers; ...in 2026; ...option | Queued |
 | 5 | Will AI replace product managers? | will ai replace product managers; will ai replace product manager jobs; how will ai change product management; can ai replace managers | Queued |
@@ -21,6 +23,10 @@ Refreshed every Monday by the daily task (see its prompt). Status: Queued, Publi
 | 11 | How to switch your career to AI from BA, QA or support (without becoming an ML engineer) | how to switch career to ai; ...to gen ai; ...to artificial intelligence | Queued |
 | 12 | AI layoffs in 2026: what actually happened in tech (dated, refreshed monthly) | ai layoffs 2026; ai layoffs india; ai layoffs tracker; ai layoffs news; ai layoffs in bangalore | Queued |
 | 13 | Should I learn AI or coding first? (freshers and career switchers) | should i learn ai or coding; ...or python; ...or software engineering; can i learn ai and ml without coding | Queued |
+
+Why 14 and 15 jump the queue (27 Dec): "how-i-use-claude-to-interrogate-my-own-requirements" is the site's best click-through page (3 clicks from 28 impressions, 10.7% CTR, position 5.2, 28 days to 24 Dec) while everything else is under 1%. Practical "how to use AI as a BA" pages are the clearest click signal the site has, and both phrases autocomplete.
+
+Not a new page: "ai for requirements gathering", "ai tools for requirements gathering", "generative ai for requirements gathering", "how to use ai in business analysis" belong to the existing the-ai-assisted-requirements-workflow-that-actually-works (position 30, 44 impressions). Candidate for a title and description test at the 5 Jan review; never write a second page for them.
 
 ## To verify on the next refresh
 

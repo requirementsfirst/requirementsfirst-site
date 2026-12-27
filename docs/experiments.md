@@ -37,6 +37,7 @@ Every bet the site makes, what we expected, when we judge it, and what happened.
 ## E18 article log
 
 - 2026-12-26: will-ai-replace-business-analysts (topic 1). Evidence: top Queued topic; autocomplete 25 Dec (gl=in) shows "will ai replace business analyst jobs", "will ai replace business analyst", "does ai replace business analyst"; no AI or career query in search-data.md (21 Dec) ranks top 20 and no AI-app referrers, so no data-led pick. Sources: BLS OOH (Aug 2026), BLS TED (Jul 2026), Microsoft Working with AI paper and blog, Naukri JobSpeak Oct-Nov 2026, Indeed Hiring Lab Jan 2026, People Matters/foundit Dec 2026. No free file. Inbound link from what-changed-about-being-a-ba-2020-2025.
+- 2026-12-27: will-ai-replace-software-testers (topic 2). Evidence: top Queued topic; autocomplete 25 Dec (gl=in) shows "will ai replace testers", "...testing jobs", "...qa testers", "...manual testers", "...automation testers"; search-data.md (21 Dec) still has no AI or career query in the top 20 and no AI-app referrers. Sources: BLS OOH (modified 30 Nov 2026), PractiTest State of Testing 2026, SmartBear AI quality gap report (Jan 2026 survey), Naukri JobSpeak Oct-Nov 2026, Naukri year-end review via ANI (16 Dec 2026). Angle: AI code is creating more testing work; execution shrinks, judgement grows. Manual-testing future left to topic 10. No free file. Inbound link from will-ai-replace-business-analysts.
 
 ## Queued for the next cloud run (29 Dec 2026)
 

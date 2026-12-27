@@ -73,7 +73,7 @@ A business analyst is hard to replace when the hardest part of their work happen
 2. **Holding domain knowledge.** An analyst who understands how a claims process or a loan approval actually runs, including the workarounds nobody documented, carries context that is not in any tool's training data.
 3. **Getting decisions made.** Requirements stall on disagreements between people. Moving them is negotiation, and the overlap with [product owner and product manager work](/posts/ba-vs-po-vs-pm-the-honest-difference/) is greatest here.
 
-Analysts whose value already sat in these three places have seen AI make them faster. Analysts whose value sat in clean documents have seen AI make them cheaper. The [shift from 2020 to 2025](/posts/what-changed-about-being-a-ba-2020-2025/) was already heading this way; AI has sped it up.
+Analysts whose value already sat in these three places have seen AI make them faster. Analysts whose value sat in clean documents have seen AI make them cheaper. The [shift from 2020 to 2025](/posts/what-changed-about-being-a-ba-2020-2025/) was already heading this way; AI has sped it up. Testers face the same split between running checks and judging risk, and [the testing version of this question](/posts/will-ai-replace-software-testers/) has its own data.
 
 ## What to do this month
 

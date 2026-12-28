@@ -10,11 +10,11 @@ Refreshed every Monday by the daily task (see its prompt). Status: Queued, Publi
 
 | # | Question (working title) | Search phrases seen (autocomplete unless noted) | Status |
 |---|---|---|---|
-| 14 | ChatGPT prompts for business analysts that hold up in real requirements work (free Word prompt pack) | chatgpt prompts for business analyst; chatgpt prompts for business analysis; best chatgpt prompts for business analysis | Queued (added 27 Dec: top priority) |
-| 15 | AI tools for business analysts: what actually helps, free and paid | ai tools for business analyst; best ai tools for business analyst; gen ai tools for business analyst; ai tools for business analyst free; ai tools for business analysis | Queued (added 27 Dec: second) |
+| 15 | AI tools for business analysts: what actually helps, free and paid | ai tools for business analyst; best ai tools for business analyst; gen ai tools for business analyst; ai tools for business analyst free; ai tools for business analysis | Queued (added 27 Dec: now top). Must not repeat the prompt pack in chatgpt-prompts-for-business-analysts: compare tools, link there for prompts |
 | 3 | AI impact on IT jobs in India: what the numbers say | ai impact on it jobs in india; ai impact on indian it jobs; ai impact on it job market; ai impact on bangalore it jobs; ai layoffs india | Queued |
 | 4 | Is business analyst a good career in 2027? | is business analyst a good career in future; ...in india; ...for freshers; ...in 2026; ...option | Queued |
-| 5 | Will AI replace product managers? | will ai replace product managers; will ai replace product manager jobs; how will ai change product management; can ai replace managers | Queued |
+| 5 | Will AI replace product managers? (and product owners) | will ai replace product managers; will ai replace product manager jobs; how will ai change product management; can ai replace managers; will ai replace product owner (seed, 28 Dec, unverified) | Queued |
+| 17 | Will AI replace project managers? | will ai replace project managers (seed; Stack Overflow blog piece of 7 Dec 2026 ranks for it, WebSearch 28 Dec) | Queued (added 28 Dec; phrases to confirm on the next autocomplete pull) |
 | 6 | Which jobs will AI replace first, and which last? (tech roles) | which jobs will ai replace first; ...last; ...in india; ...by 2030; ...the most; jobs safe from ai; jobs safe from ai in 10 years | Queued |
 | 7 | AI product manager: what the job is, salary in India and a roadmap | ai product manager; ai product manager salary in india; ai product manager roadmap; ai product manager jobs; ai product manager course | Queued |
 | 8 | Will AI replace data analysts? (and BI analysts) | will ai replace data analyst jobs; will ai replace business intelligence analyst | Queued |
@@ -23,6 +23,8 @@ Refreshed every Monday by the daily task (see its prompt). Status: Queued, Publi
 | 11 | How to switch your career to AI from BA, QA or support (without becoming an ML engineer) | how to switch career to ai; ...to gen ai; ...to artificial intelligence | Queued |
 | 12 | AI layoffs in 2026: what actually happened in tech (dated, refreshed monthly) | ai layoffs 2026; ai layoffs india; ai layoffs tracker; ai layoffs news; ai layoffs in bangalore | Queued |
 | 13 | Should I learn AI or coding first? (freshers and career switchers) | should i learn ai or coding; ...or python; ...or software engineering; can i learn ai and ml without coding | Queued |
+| 16 | Will AI replace scrum masters and agile coaches? | will ai replace scrum master (seed); heavy Scrum.org and Scrum Alliance coverage in 2026 incl. "dangerous middle agile roles AI will erode first" (WebSearch 28 Dec) | Queued (added 28 Dec; phrases to confirm) |
+| 18 | Is it worth joining IT as a fresher in 2027? (India) | is it worth (seed); ai jobs for freshers (seed); many Indian news pieces on fresher hiring and entry-level IT jobs in 2026 (WebSearch 28 Dec) | Queued (added 28 Dec; phrases to confirm) |
 
 Why 14 and 15 jump the queue (27 Dec): "how-i-use-claude-to-interrogate-my-own-requirements" is the site's best click-through page (3 clicks from 28 impressions, 10.7% CTR, position 5.2, 28 days to 24 Dec) while everything else is under 1%. Practical "how to use AI as a BA" pages are the clearest click signal the site has, and both phrases autocomplete.
 
@@ -30,7 +32,7 @@ Not a new page: "ai for requirements gathering", "ai tools for requirements gath
 
 ## To verify on the next refresh
 
-Will AI replace scrum masters / project managers / product owners; is it worth entering tech as a fresher now; AI and the BA interview (what hiring managers ask now); prompt engineering as a job; how to use AI at work without making yourself replaceable.
+28 Dec refresh: the autocomplete endpoint was blocked for this unattended run (fetch permission not granted), so no phrases were pulled; topics 16 to 18 were added from WebSearch coverage and seeds and need autocomplete confirmation on 4 Jan. Still to check: AI and the BA interview (what hiring managers ask now); prompt engineering as a job; how to use AI at work without making yourself replaceable.
 
 ## Published
 
@@ -38,6 +40,7 @@ Will AI replace scrum masters / project managers / product owners; is it worth e
 |---|---|---|
 | 2026-12-26 | will-ai-replace-business-analysts | 1 (Will AI replace business analysts?) |
 | 2026-12-27 | will-ai-replace-software-testers | 2 (Will AI replace software testers? Manual vs automation vs QA) |
+| 2026-12-28 | chatgpt-prompts-for-business-analysts | 14 (ChatGPT prompts for business analysts, free Word prompt pack) |
 
 ## Dropped
 

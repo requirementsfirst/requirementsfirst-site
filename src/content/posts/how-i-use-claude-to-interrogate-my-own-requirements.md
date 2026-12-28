@@ -41,7 +41,7 @@ If you can't write the prose version, you don't have a requirement. You have a f
 >
 > [paste prose]
 
-I have variations of this prompt for different contexts — sometimes "skeptical senior engineer", sometimes "QA lead with a grudge", sometimes "the architect who never thinks anyone considers performance". Different personas surface different gaps. The pattern is the same: ask the AI to play the role of the person who will eventually tear into the requirement, before that person actually does.
+I have variations of this prompt for different contexts — sometimes "skeptical senior engineer", sometimes "QA lead with a grudge", sometimes "the architect who never thinks anyone considers performance". Different personas surface different gaps. The pattern is the same: ask the AI to play the role of the person who will eventually tear into the requirement, before that person actually does. For the smaller, task-by-task prompts I use around this one (interview notes, ambiguous words, change impact), see [ChatGPT prompts for business analysts](/posts/chatgpt-prompts-for-business-analysts/).
 
 **Step 3: Read the questions Claude raises. Most are good. Some are nonsense.**
 

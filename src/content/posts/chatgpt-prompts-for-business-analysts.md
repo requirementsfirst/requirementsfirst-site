@@ -70,7 +70,7 @@ The limits matter: it was a small, convenience-sampled study in Germany, partici
 
 ## Is it safe to paste requirements into ChatGPT?
 
-Pasting requirements into ChatGPT is safe only after you remove anything that identifies a person and only in a tool your employer allows. In India, the government notified the Digital Personal Data Protection Rules in November 2025 with a staggered rollout over 12 to 18 months, and [YourStory's report on the notification](https://yourstory.com/2025/11/digital-personal-data-protection-dpdp-rules-2025-rollout-over-18-months) notes that penalties "can run up to Rs 250 crore per breach for data fiduciaries." Interview notes are full of names, phone numbers and customer IDs, and none of the eight prompts needs them: replace names with roles and IDs with placeholders before you paste.
+Pasting requirements into ChatGPT is safe only after you remove anything that identifies a person and only in a tool your employer allows. In India, the government notified the Digital Personal Data Protection Rules in November 2025 with a staggered rollout over 12 to 18 months, and [YourStory's report on the notification](https://yourstory.com/2025/11/digital-personal-data-protection-dpdp-rules-2025-rollout-over-18-months) notes that penalties "can run up to Rs 250 crore per breach for data fiduciaries." Interview notes are full of names, phone numbers and customer IDs, and none of the eight prompts needs them: replace names with roles and IDs with placeholders before you paste. Which assistant counts as allowed is covered in [AI tools for business analysts](/posts/ai-tools-for-business-analysts/): often it is the one already inside Jira, Confluence or Microsoft 365.
 
 ## What to do this month
 

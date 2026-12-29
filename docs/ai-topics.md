@@ -10,7 +10,6 @@ Refreshed every Monday by the daily task (see its prompt). Status: Queued, Publi
 
 | # | Question (working title) | Search phrases seen (autocomplete unless noted) | Status |
 |---|---|---|---|
-| 15 | AI tools for business analysts: what actually helps, free and paid | ai tools for business analyst; best ai tools for business analyst; gen ai tools for business analyst; ai tools for business analyst free; ai tools for business analysis | Queued (added 27 Dec: now top). Must not repeat the prompt pack in chatgpt-prompts-for-business-analysts: compare tools, link there for prompts |
 | 3 | AI impact on IT jobs in India: what the numbers say | ai impact on it jobs in india; ai impact on indian it jobs; ai impact on it job market; ai impact on bangalore it jobs; ai layoffs india | Queued |
 | 4 | Is business analyst a good career in 2027? | is business analyst a good career in future; ...in india; ...for freshers; ...in 2026; ...option | Queued |
 | 5 | Will AI replace product managers? (and product owners) | will ai replace product managers; will ai replace product manager jobs; how will ai change product management; can ai replace managers; will ai replace product owner (seed, 28 Dec, unverified) | Queued |
@@ -41,6 +40,7 @@ Not a new page: "ai for requirements gathering", "ai tools for requirements gath
 | 2026-12-26 | will-ai-replace-business-analysts | 1 (Will AI replace business analysts?) |
 | 2026-12-27 | will-ai-replace-software-testers | 2 (Will AI replace software testers? Manual vs automation vs QA) |
 | 2026-12-28 | chatgpt-prompts-for-business-analysts | 14 (ChatGPT prompts for business analysts, free Word prompt pack) |
+| 2026-12-29 | ai-tools-for-business-analysts | 15 (AI tools for business analysts: what actually helps, free and paid) |
 
 ## Dropped
 

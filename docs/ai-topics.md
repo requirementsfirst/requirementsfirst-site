@@ -28,6 +28,8 @@ Why 14 and 15 jump the queue (27 Dec): "how-i-use-claude-to-interrogate-my-own-r
 
 Not a new page: "ai for requirements gathering", "ai tools for requirements gathering", "generative ai for requirements gathering", "how to use ai in business analysis" belong to the existing the-ai-assisted-requirements-workflow-that-actually-works (position 30, 44 impressions). Candidate for a title and description test at the 5 Jan review; never write a second page for them.
 
+Title year (research run, 30 Dec): from 1 Jan 2027 the working titles that say 2026 or 2027 should say "in 2027" (topics 4, 9, 18 already do). Ahrefs (12 Oct 2026) found the year in 17.6% to 22.9% of ChatGPT's own fan-out searches, so a dated title matches the searches AI apps run. No re-ranking: no finding this run showed new demand for one topic over another.
+
 ## To verify on the next refresh
 
 28 Dec refresh: the autocomplete endpoint was blocked for this unattended run (fetch permission not granted), so no phrases were pulled; topics 16 to 18 were added from WebSearch coverage and seeds and need autocomplete confirmation on 4 Jan. Still to check: AI and the BA interview (what hiring managers ask now); prompt engineering as a job; how to use AI at work without making yourself replaceable.

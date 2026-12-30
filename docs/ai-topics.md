@@ -10,7 +10,6 @@ Refreshed every Monday by the daily task (see its prompt). Status: Queued, Publi
 
 | # | Question (working title) | Search phrases seen (autocomplete unless noted) | Status |
 |---|---|---|---|
-| 3 | AI impact on IT jobs in India: what the numbers say | ai impact on it jobs in india; ai impact on indian it jobs; ai impact on it job market; ai impact on bangalore it jobs; ai layoffs india | Queued |
 | 4 | Is business analyst a good career in 2027? | is business analyst a good career in future; ...in india; ...for freshers; ...in 2026; ...option | Queued |
 | 5 | Will AI replace product managers? (and product owners) | will ai replace product managers; will ai replace product manager jobs; how will ai change product management; can ai replace managers; will ai replace product owner (seed, 28 Dec, unverified) | Queued |
 | 17 | Will AI replace project managers? | will ai replace project managers (seed; Stack Overflow blog piece of 7 Dec 2026 ranks for it, WebSearch 28 Dec) | Queued (added 28 Dec; phrases to confirm on the next autocomplete pull) |
@@ -41,6 +40,7 @@ Not a new page: "ai for requirements gathering", "ai tools for requirements gath
 | 2026-12-27 | will-ai-replace-software-testers | 2 (Will AI replace software testers? Manual vs automation vs QA) |
 | 2026-12-28 | chatgpt-prompts-for-business-analysts | 14 (ChatGPT prompts for business analysts, free Word prompt pack) |
 | 2026-12-29 | ai-tools-for-business-analysts | 15 (AI tools for business analysts: what actually helps, free and paid) |
+| 2026-12-30 | ai-impact-on-it-jobs-in-india | 3 (AI impact on IT jobs in India: what the 2026 numbers actually say; covers ai layoffs india as a section, so topic 12 must stay a dated 2026 layoffs roundup and link here rather than repeat India headcount) |
 
 ## Dropped
 

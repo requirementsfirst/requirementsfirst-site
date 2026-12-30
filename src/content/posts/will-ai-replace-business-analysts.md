@@ -55,7 +55,7 @@ For an Indian BA, that pattern is the real story. The traditional route, a BA se
 
 Forward-looking estimates point the same way. A [People Matters report from December 2026](https://www.peoplematters.in/amp/article/recruiting-and-onboarding/is-ai-the-only-skill-indian-employers-want-in-2027-the-hiring-data-suggests-otherwise-53656), citing foundit's annual hiring outlook, expects productivity-related roles, including business analytics, to grow 15 to 20% in 2027, and roles that combine domain expertise with complementary skills to grow by the same range. These are projections from a job portal, not official statistics, so treat them as direction rather than fact.
 
-None of the Indian sources break out business analysts as a separate line. Anyone quoting you an exact figure for "BA jobs lost to AI in India" is inventing it.
+The wider industry picture, including headcount at the big IT firms and which roles are growing, is in [what the 2026 numbers say about AI and IT jobs in India](/posts/ai-impact-on-it-jobs-in-india/). None of the Indian sources break out business analysts as a separate line. Anyone quoting you an exact figure for "BA jobs lost to AI in India" is inventing it.
 
 ## Will AI replace junior business analysts first?
 

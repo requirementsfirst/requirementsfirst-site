@@ -77,6 +77,8 @@ The specific practices are in the earlier pieces. Write predictions and check th
 
 The BAs who do this do not have more talent than the ones who do not. They have a higher tolerance for delayed, invisible, uncomfortable work. That tolerance is the entire moat.
 
+If you are still deciding whether to start at all, the 2026 hiring data on [whether business analyst is a good career in 2027](/posts/is-business-analyst-a-good-career/) points the same way: the market now pays for the experienced, judgement-heavy end of the role.
+
 ## What this means if you are not early
 
 If you are five or ten years in and you recognise yourself in the plateauing BA, the news is better than it feels. The compounding work produces results from the day you start it, regardless of how many years you spent not doing it. The calibration loop does not care that you are starting late. It only cares that you run it.

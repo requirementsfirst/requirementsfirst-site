@@ -61,7 +61,7 @@ The practical reason to understand this: your title is a poor guide to your care
 
 A BA who wants to become a PM doesn't need to wait for a PM job to open up. They need to start owning outcomes — taking responsibility for whether a feature succeeds, not just whether the requirements were well-documented. The ones who do this get promoted into PM roles because they're already doing the work. The ones who wait for the title stay BAs.
 
-Equally, a PM who only does PO-level work — grooming backlogs, running ceremonies, never actually setting direction — will find their role precarious, because that work is more easily replaced or offshored than genuine direction-setting. The title protects you less than the accountability does.
+Equally, a PM who only does PO-level work — grooming backlogs, running ceremonies, never actually setting direction — will find their role precarious, because that work is more easily replaced or offshored than genuine direction-setting. The title protects you less than the accountability does. The 2026 hiring data on [whether AI will replace product managers](/posts/will-ai-replace-product-managers/) points the same way: backlog administration is the part AI absorbs first.
 
 ## The honest summary
 

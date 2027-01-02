@@ -81,6 +81,8 @@ If your project is early, in discovery or still shaping requirements, give assum
 
 That fourth step changes how the log is read. When the status update only ever contains reds and overdue items, people start paying attention to it, because it is always short and always relevant. If your status updates are turning into [one-page arguments for a decision](/posts/the-one-page-artifact-that-earns-the-right-to-push-back/), the RAID log is the evidence behind them.
 
+The compiling half of this routine is the part AI tools now draft for you; the re-rating and the awkward conversations about reds are not. I looked at what that means for the job itself in [will AI replace project managers](/posts/will-ai-replace-project-managers/).
+
 ## Get the template
 
 I built this as a free Notion template: one RAID Log database with the severity, rating, days-open and review-due formulas built in, a Red items list, a Review overdue list, a board of open items by type, and the refund portal example filled in.

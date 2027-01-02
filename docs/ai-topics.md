@@ -10,7 +10,6 @@ Refreshed every Monday by the daily task (see its prompt). Status: Queued, Publi
 
 | # | Question (working title) | Search phrases seen (autocomplete unless noted) | Status |
 |---|---|---|---|
-| 17 | Will AI replace project managers? | will ai replace project managers (seed; Stack Overflow blog piece of 7 Dec 2026 ranks for it, WebSearch 28 Dec) | Queued (added 28 Dec; phrases to confirm on the next autocomplete pull) |
 | 6 | Which jobs will AI replace first, and which last? (tech roles) | which jobs will ai replace first; ...last; ...in india; ...by 2030; ...the most; jobs safe from ai; jobs safe from ai in 10 years | Queued |
 | 7 | AI product manager: what the job is, salary in India and a roadmap | ai product manager; ai product manager salary in india; ai product manager roadmap; ai product manager jobs; ai product manager course | Queued |
 | 8 | Will AI replace data analysts? (and BI analysts) | will ai replace data analyst jobs; will ai replace business intelligence analyst | Queued |
@@ -43,6 +42,7 @@ Title year (research run, 30 Dec): from 1 Jan 2027 the working titles that say 2
 | 2026-12-30 | ai-impact-on-it-jobs-in-india | 3 (AI impact on IT jobs in India: what the 2026 numbers actually say; covers ai layoffs india as a section, so topic 12 must stay a dated 2026 layoffs roundup and link here rather than repeat India headcount) |
 | 2026-12-31 | is-business-analyst-a-good-career | 4 (Is business analyst a good career in 2027? Freshers, switchers, career paths, pay evidence; AI detail links to will-ai-replace-business-analysts) |
 | 2027-01-01 | will-ai-replace-product-managers | 5 (Will AI replace product managers in 2027? Covers product owners as a section; AI PM salary and roadmap stay with topic 7, which should link here) |
+| 2027-01-02 | will-ai-replace-project-managers | 17 (Will AI replace project managers in 2027? Coordinators, PMs and delivery managers; covers project coordinators and Indian IT delivery PMs as sections) |
 
 ## Dropped
 
